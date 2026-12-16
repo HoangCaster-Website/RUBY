@@ -365,8 +365,12 @@
     .contact-item strong { font-size: .95rem; }
     .hours { display: grid; grid-template-columns: 1fr auto; gap: 7px 18px; max-width: 370px; margin-top: 27px; padding-top: 26px; border-top: 1px solid rgba(255,255,255,.14); font-size: .9rem; }
     .hours span:nth-child(even) { color: #f0cfe3; font-weight: 700; }
-    .map-wrap { min-height: 590px; background: #e8e1e7; }
-    .map-wrap iframe { width: 100%; height: 100%; min-height: 590px; border: 0; filter: saturate(.78) contrast(.93); }
+    .visit-location { display: grid; grid-template-rows: auto 1fr; min-width: 0; }
+    .visit-photo { margin: 0; background: #f3dceb; color: var(--plum-dark); }
+    .visit-photo img { display: block; width: 100%; height: auto; }
+    .visit-photo figcaption { padding: 16px clamp(20px, 4vw, 32px); font-size: .95rem; }
+    .map-wrap { min-height: 320px; background: #e8e1e7; }
+    .map-wrap iframe { display: block; width: 100%; height: 100%; min-height: 320px; border: 0; filter: saturate(.78) contrast(.93); }
 
     .footer { padding: 42px 0 115px; }
     .footer-grid { display: grid; grid-template-columns: 1.2fr .8fr .8fr; gap: 40px; align-items: start; padding-bottom: 35px; border-bottom: 1px solid var(--line); }
@@ -835,8 +839,14 @@
                 <span data-i18n="hoursSunday">Sonntag</span><span data-i18n="closed">Geschlossen</span>
               </div>
             </div>
-            <div class="map-wrap">
-              <iframe title="Map to Ruby Nails & Beauty" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" src="https://www.google.com/maps?q=Konstanzerstrasse%2024-26%2C%209500%20Wil%20SG%2C%20Switzerland&output=embed"></iframe>
+            <div class="visit-location">
+              <figure class="visit-photo">
+                <img src="assets/images/wil-spital-pflegezentrum.png" width="2048" height="1536" alt="Wegweiser Spital / Pflegezentrum, Wil SG" loading="lazy">
+                <figcaption data-i18n="visitLocationNote">Ruby Nails &amp; Beauty liegt in Wil SG beim Spital und Pflegezentrum. Achte auf den Wegweiser im Foto.</figcaption>
+              </figure>
+              <div class="map-wrap">
+                <iframe title="Map to Ruby Nails & Beauty" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" src="https://www.google.com/maps?q=Konstanzerstrasse%2024-26%2C%209500%20Wil%20SG%2C%20Switzerland&output=embed"></iframe>
+              </div>
             </div>
           </div>
         </div>
@@ -899,6 +909,7 @@
         galleryEyebrow: "Selected Work", galleryTitle: "Details, die für sich sprechen.", galleryText: "Ein kleiner Einblick in Rubys Arbeiten – von sanften Nude-Tönen bis zu ausdrucksstarken Lashes und gepflegten Brows.", galleryRed: "Elegant Red", galleryNude: "Nude & Glitter", galleryBrows: "Defined Brows", galleryLashes: "Soft Volume Lashes",
         experienceEyebrow: "The Ruby Experience", experienceTitle: "Mehr als ein Termin – eine kleine Auszeit.", experienceText: "Ruby möchte, dass du dich vom ersten Moment an willkommen fühlst. Jede Behandlung wird individuell besprochen und mit Ruhe, Sorgfalt und einem Blick fürs Detail umgesetzt.", experience1Title: "Persönliche Beratung", experience1Text: "Form, Stil und Ergebnis werden passend zu dir abgestimmt.", experience2Title: "Sorgfältige Ausführung", experience2Text: "Saubere, präzise Arbeit mit Zeit für feine Details.", experience3Title: "Positive Energie", experience3Text: "Eine freundliche Atmosphäre, in der du dich entspannen kannst.", reserveMoment: "Deinen Moment reservieren",
         visitEyebrow: "Besuche uns in St. Gallen", visitTitle: "Bereit für deinen Ruby-Moment?", visitText: "Termine können direkt und unkompliziert über WhatsApp vereinbart werden.", addressLabel: "Adresse", phoneLabel: "Telefon / WhatsApp", bookWhatsapp: "Jetzt über WhatsApp buchen", hoursMonSat: "Montag – Samstag", hoursSunday: "Sonntag", closed: "Geschlossen",
+        visitLocationNote: "Ruby Nails & Beauty liegt in Wil SG beim Spital und Pflegezentrum. Achte auf den Wegweiser im Foto.",
         footerText: "Persönliche Nails-, Lashes- und Beauty-Behandlungen mit Sorgfalt, Wärme und positiver Energie – im Herzen von St. Gallen.", footerExplore: "Entdecken", footerContact: "Kontakt", footerNote: "Mit Sorgfalt in St. Gallen gestaltet.", mobileBook: "Termin über WhatsApp buchen"
       },
       en: {
@@ -921,6 +932,7 @@
         galleryEyebrow: "Selected Work", galleryTitle: "Details that speak for themselves.", galleryText: "A glimpse of Ruby’s work – from soft nude shades to expressive lashes and beautifully defined brows.", galleryRed: "Elegant Red", galleryNude: "Nude & Glitter", galleryBrows: "Defined Brows", galleryLashes: "Soft Volume Lashes",
         experienceEyebrow: "The Ruby Experience", experienceTitle: "More than an appointment – a little time out.", experienceText: "Ruby wants you to feel welcome from the very first moment. Every treatment is discussed individually and carried out with calm, care and attention to detail.", experience1Title: "Personal consultation", experience1Text: "Shape, style and finish are tailored to you.", experience2Title: "Careful execution", experience2Text: "Clean, precise work with time for fine details.", experience3Title: "Positive energy", experience3Text: "A friendly setting where you can relax and feel at ease.", reserveMoment: "Reserve your moment",
         visitEyebrow: "Visit us in St. Gallen", visitTitle: "Ready for your Ruby moment?", visitText: "Appointments can be booked quickly and easily via WhatsApp.", addressLabel: "Address", phoneLabel: "Phone / WhatsApp", bookWhatsapp: "Book via WhatsApp now", hoursMonSat: "Monday – Saturday", hoursSunday: "Sunday", closed: "Closed",
+        visitLocationNote: "Ruby Nails & Beauty is in Wil SG, near the hospital and care centre. Look for the Spital / Pflegezentrum sign in the photo.",
         footerText: "Personal nail, lash and beauty treatments with care, warmth and positive energy – in the heart of St. Gallen.", footerExplore: "Explore", footerContact: "Contact", footerNote: "Made with care in St. Gallen.", mobileBook: "Book via WhatsApp"
       }
     };
